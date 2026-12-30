@@ -64,130 +64,135 @@ export const BATCHES: BatchConfig[] = [
 
       internalMarksSheets: {
         IP1: {
-         /* "CSE": {
-            id: "1vyc5-jkDZ7ea8ybv0gdo7txkMAyI3Nb3uUYtcAHUs", name: "CSE"
-          },
-          "AI&DS": {
-            id: "1qunpBSRmyWbMxn-jarQZRnJ7Zy-EL0Rj7j27wo8ss",
-            name: "AI&DS"
-          },
-          "EEE": {
-            id: "1NYFErX98ikEsH05sgRO3dPAufl2qvBLj5qy3n5zKnI",
-            name: "EEE"
-          },
-          "ECE": {
-            id: "1VlbknsYCsEW0MKV105yFFyXy8cSW76NNPXe-F_gNWQ",
-            name: "ECE"
-          },
-          "CIVIL": {
-            id: "1L1G2RVigYQUVX9_PRMYy4fI82laiSu4hu-XJY1CCLc",
-            name: "CIVIL"
-          },
-          "BME": {
-            id: "1gwiwgm6uokaJx0LGUpawa9hgYzyTTCvUV-v-wpvyg",
-            name: "BME"
-          },
-          "IT": {
-            id: "1b_Sz2usYaKkFmBUULwbjmCEyDt0eCWLvwb5RxVVfhU",
-            name: "IT"
-          },
-          "MECH": {
-            id: "1Bc97zFS-zPrbMipCw4IhwQE5S0RKOrrBHw0PjvtgM",
-            name: "MECH"
-          }*/
+      "AI&DS": {
+    id: "1q95OI1JjyZDmBnJlkOi7dE6PVvZsVmzdY3n_wO9sEZU",
+    name: "AI&DS"
+  },
+  "AI&ML": {
+    id: "1uB_gtVSIfZmVteejgIvmDblUxJlX9LQoRycDvvYnF-g",
+    name: "AI&ML"
+  },
+  "BME": {
+    id: "1NVCsZT9BmQaSKofcQ3GBobndW9pwiEhRhMlUGOiMbd4",
+    name: "BME"
+  },
+  "CSE": {
+    id: "1nLxYQG5m66FbEvKw6to2sFTc2jBwTGSmuCJTOIBpaNw",
+    name: "CSE"
+  },
+  "CIVIL": {
+    id: "1d1kuMxY3LwuoulmvUiKjRi6ffcjyTbOH3fi1Mwik05w",
+    name: "CIVIL"
+  },
+  "ECE": {
+    id: "1J37wOnG5GMMc4-CILe93E6j_6uEqBAPdfa4PekOC_cg",
+    name: "ECE"
+  },
+  "EEE": {
+    id: "1Le6cNHyLnH2whKP3QCIc-77U6MUpR_euID9v4ewuf9Q",
+    name: "EEE"
+  },
+  "MECH": {
+    id: "1yjZ9uf92Ji4yL4jV7-pslTXWxosddhsUlIj0GtKDSfY",
+    name: "MECH"
+  },
+  "IT": {
+    id: "1N7OMMyrm1Uo9jm2-vEBHA7zrwd_RVf_ys2rjE4xFVRM",
+    name: "IT"
+  }
         }
       },
 
       subjectConfig: {
         defaultMaxMarks: {
-          Theory: 20,
+          Theory: 28,
           Lab: 20,
-          "Lab+Theory": 20
+          "Lab+Theory": 23
         },
 
         departments: {
-         /* "CSE": [
-            { code: "CS3591", type: "Lab+Theory", maxMarks: 20 },
-            { code: "CB3491", type: "Theory", maxMarks: 20 },
-            { code: "CS3501", type: "Lab+Theory", maxMarks: 20 },
-            { code: "CCS341", type: "Lab+Theory", maxMarks: 20 },
-            { code: "CS3551", type: "Theory", maxMarks: 20 },
-            { code: "CCS375", type: "Lab+Theory", maxMarks: 20 },
-            { code: "MX3084", type: "Theory", maxMarks: 20 }
-          ],
+         
+  "CIVIL": [
+    { code: "MA26C01", type: "Theory", maxMarks: 23 },
+    { code: "EN26C01", type: "Theory", maxMarks: 23 },
+    { code: "UC26H01", type: "Theory", maxMarks: 23 },
+    { code: "CY26C01", type: "Lab+Theory", maxMarks: 28 },
+    { code: "CS26C02", type: "Lab+Theory", maxMarks: 28 },
+    { code: "CE26C01", type: "Lab+Theory", maxMarks: 28 }
+  ],
 
-          "BME": [
-            { code: "BM3591", type: "Theory", maxMarks: 20 },
-            { code: "BM3551", type: "Theory", maxMarks: 20 },
-            { code: "CBM333", type: "Theory", maxMarks: 20 },
-            { code: "CBM351", type: "Theory", maxMarks: 20 },
-            { code: "CBM342", type: "Theory", maxMarks: 20 },
-            { code: "BM3561", type: "Lab", maxMarks: 20 },
-            { code: "BM3562", type: "Lab", maxMarks: 20 }
-          ],
+  "MECH": [
+    { code: "MA26C01", type: "Theory", maxMarks: 23 },
+    { code: "EN26C01", type: "Theory", maxMarks: 23 },
+    { code: "UC26H01", type: "Theory", maxMarks: 23 },
+    { code: "CY26C01", type: "Lab+Theory", maxMarks: 28 },
+    { code: "ME26C02", type: "Theory", maxMarks: 23 },
+    { code: "CS26C02", type: "Lab+Theory", maxMarks: 28 }
+  ],
 
-          "AI&DS": [
-            { code: "AD3501", type: "Theory", maxMarks: 20 },
-            { code: "CS3351", type: "Theory", maxMarks: 20 },
-            { code: "CCS366", type: "Lab+Theory", maxMarks: 20 },
-            { code: "CCS335", type: "Lab+Theory", maxMarks: 20 },
-            { code: "CCS334", type: "Lab+Theory", maxMarks: 20 },
-            { code: "CW3551", type: "Lab+Theory", maxMarks: 20 },
-            { code: "AD3551", type: "Lab", maxMarks: 20 }
-          ],
+  "EEE": [
+    { code: "MA26C01", type: "Theory", maxMarks: 23 },
+    { code: "EN26C01", type: "Theory", maxMarks: 23 },
+    { code: "UC26H01", type: "Theory", maxMarks: 23 },
+    { code: "CY26C01", type: "Lab+Theory", maxMarks: 28 },
+    { code: "GE26C01", type: "Theory", maxMarks: 23 },
+    { code: "CS26C01", type: "Lab+Theory", maxMarks: 28 }
+  ],
 
-          "IT": [
-            { code: "CS3591", type: "Lab+Theory", maxMarks: 20 },
-            { code: "IT3501", type: "Theory", maxMarks: 20 },
-            { code: "CS3551", type: "Theory", maxMarks: 20 },
-            { code: "CS3691", type: "Lab+Theory", maxMarks: 20 },
-            { code: "CCS335", type: "Lab+Theory", maxMarks: 20 },
-            { code: "CCS346", type: "Lab+Theory", maxMarks: 20 },
-            { code: "MX3084", type: "Theory", maxMarks: 20 },
-            { code: "IT3511", type: "Lab", maxMarks: 20 }
-          ],
+  "ECE": [
+    { code: "MA26C01", type: "Theory", maxMarks: 23 },
+    { code: "EN26C01", type: "Theory", maxMarks: 23 },
+    { code: "UC26H01", type: "Theory", maxMarks: 23 },
+    { code: "PH26C01", type: "Lab+Theory", maxMarks: 28 },
+    { code: "EE26C01", type: "Theory", maxMarks: 23 },
+    { code: "CS26C01", type: "Lab+Theory", maxMarks: 28 }
+  ],
 
-          "EEE": [
-            { code: "EE3501", type: "Theory", maxMarks: 20 },
-            { code: "EE3591", type: "Theory", maxMarks: 20 },
-            { code: "EE3503", type: "Theory", maxMarks: 20 },
-            { code: "EE3006", type: "Theory", maxMarks: 20 },
-            { code: "EE3022", type: "Lab+Theory", maxMarks: 20 },
-            { code: "EE3009", type: "Lab+Theory", maxMarks: 20 },
-            { code: "EE3511", type: "Lab", maxMarks: 20 },
-            { code: "EE3512", type: "Lab", maxMarks: 20 }
-          ],
+  "CSE": [
+    { code: "MA26C01", type: "Theory", maxMarks: 23 },
+    { code: "EN26C01", type: "Theory", maxMarks: 23 },
+    { code: "UC26H01", type: "Theory", maxMarks: 23 },
+    { code: "CY26C01", type: "Lab+Theory", maxMarks: 28 },
+    { code: "EE26C02", type: "Theory", maxMarks: 23 },
+    { code: "CS26C01", type: "Lab+Theory", maxMarks: 28 }
+  ],
 
-          "ECE": [
-            { code: "EC3552", type: "Theory", maxMarks: 20 },
-            { code: "CEC366", type: "Theory", maxMarks: 20 },
-            { code: "EC3551", type: "Theory", maxMarks: 20 },
-            { code: "MX3084", type: "Theory", maxMarks: 20 },
-            { code: "EC3561", type: "Lab", maxMarks: 20 }
-          ],
+  "IT": [
+    { code: "MA26C01", type: "Theory", maxMarks: 23 },
+    { code: "EN26C01", type: "Theory", maxMarks: 23 },
+    { code: "UC26H01", type: "Theory", maxMarks: 23 },
+    { code: "PH26C01", type: "Lab+Theory", maxMarks: 28 },
+    { code: "EE26C02", type: "Theory", maxMarks: 23 },
+    { code: "CS26C01", type: "Lab+Theory", maxMarks: 28 }
+  ],
 
-          "CIVIL": [
-            { code: "CE3501", type: "Theory", maxMarks: 20 },
-            { code: "CE3502", type: "Theory", maxMarks: 20 },
-            { code: "CE3503", type: "Theory", maxMarks: 20 },
-            { code: "CE3003", type: "Theory", maxMarks: 20 },
-            { code: "CE3011", type: "Lab", maxMarks: 20 },
-            { code: "CE3016", type: "Theory", maxMarks: 20 },
-            { code: "MX3084", type: "Theory", maxMarks: 20 },
-            { code: "CE3511", type: "Lab", maxMarks: 20 },
-            { code: "CE3512", type: "Lab", maxMarks: 20 }
-          ],
+  "BME": [
+    { code: "MA26C01", type: "Theory", maxMarks: 23 },
+    { code: "EN26C01", type: "Theory", maxMarks: 23 },
+    { code: "UC26H01", type: "Theory", maxMarks: 23 },
+    { code: "CY26C01", type: "Lab+Theory", maxMarks: 28 },
+    { code: "EE26C01", type: "Theory", maxMarks: 23 },
+    { code: "CS26C01", type: "Lab+Theory", maxMarks: 28 }
+  ],
 
-          "MECH": [
-            { code: "ME3691", type: "Theory", maxMarks: 20 },
-            { code: "CME389", type: "Theory", maxMarks: 20 },
-            { code: "CME340", type: "Theory", maxMarks: 20 },
-            { code: "CME380", type: "Theory", maxMarks: 20 },
-            { code: "CME364", type: "Theory", maxMarks: 20 },
-            { code: "OCS351", type: "Theory", maxMarks: 20 },
-            { code: "ME3682", type: "Lab", maxMarks: 20 },
-            { code: "ME3681", type: "Lab", maxMarks: 20 }
-          ] */
+  "CSE(AIML)": [
+    { code: "MA26C01", type: "Theory", maxMarks: 23 },
+    { code: "EN26C01", type: "Theory", maxMarks: 23 },
+    { code: "UC26H01", type: "Theory", maxMarks: 23 },
+    { code: "CY26C01", type: "Lab+Theory", maxMarks: 28 },
+    { code: "EE26C02", type: "Theory", maxMarks: 23 },
+    { code: "CS26C01", type: "Lab+Theory", maxMarks: 28 }
+  ],
+
+  "AI&DS": [
+    { code: "MA26C01", type: "Theory", maxMarks: 23 },
+    { code: "EN26C01", type: "Theory", maxMarks: 23 },
+    { code: "UC26H01", type: "Theory", maxMarks: 23 },
+    { code: "PH26C01", type: "Lab+Theory", maxMarks: 28 },
+    { code: "EE26C02", type: "Theory", maxMarks: 23 },
+    { code: "CS26C01", type: "Lab+Theory", maxMarks: 28 }
+  ]
+
         }
       }
     }
